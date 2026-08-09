@@ -1,0 +1,12 @@
+{
+  "name": "fusion-note-server",
+  "version": "0.1.0",
+  "description": "Fusion Note 协作服务端：REST 认证 + WebSocket 实时同步",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8"
+  }
+}

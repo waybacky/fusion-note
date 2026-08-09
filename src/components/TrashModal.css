@@ -1,0 +1,7 @@
+.trash-modal { width:min(620px,calc(100vw - 32px)); }
+.trash-modal .modal-body p { font-size:12px; line-height:1.6; }
+.trash-list { max-height:430px; overflow:auto; }
+.trash-row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--border); }
+.trash-row strong { display:block; overflow-wrap:anywhere; }
+.trash-row small { display:block; margin-top:3px; opacity:.7; overflow-wrap:anywhere; }
+.trash-row button { display:inline-flex; align-items:center; gap:5px; flex:none; }

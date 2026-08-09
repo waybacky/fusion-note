@@ -1,0 +1,3 @@
+.note-properties-modal { width:min(560px,calc(100vw - 32px)); }
+.note-properties-modal .modal-body p { font-size:12px; line-height:1.6; }
+.note-properties-modal textarea { width:100%; box-sizing:border-box; font:13px/1.5 monospace; resize:vertical; }
